@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Four New Record Linear Codes over GF(3), GF(4), and GF(5)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/record-linear-codes-gf3-gf4-gf5"
+doi: "10.5281/zenodo.25143987"

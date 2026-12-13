@@ -1,0 +1,30 @@
+{
+  "title": "Four New Record Linear Codes over GF(3), GF(4), and GF(5)",
+  "upload_type": "software",
+  "description": "Explicit generator matrices and exhaustive verifiers for four new projective linear codes improving 18- to 25-year-old codetables.de lower bounds: [230,10,142]_3 (+1 over 2001 bound 141), [222,12,144]_4 (+1 over 2008 bound 143), [217,12,140]_4 (+1 over 2008 bound 139), and [91,8,63]_5 (+1 over 2003 bound 62).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "coding theory",
+    "linear codes",
+    "minimum distance",
+    "finite fields",
+    "codetables",
+    "BCH codes",
+    "constacyclic codes"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-linear-codes-gf3-gf4-gf5/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
